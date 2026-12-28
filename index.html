@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nadanapriyadharshini S | Aspiring Data Analyst &amp; Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Nadanapriyadharshini S — MCA student at Fatima College, Aspiring Data Analyst and Web Developer passionate about Python, SQL, Power BI, Tableau, and practical web applications."
+  />
+  <meta
+    name="keywords"
+    content="Nadanapriyadharshini S, Data Analyst, Web Developer, MCA, Fatima College, Python, SQL, PostgreSQL, MySQL, Power BI, Tableau, Microsoft Excel, HTML, CSS, Tamil Nadu"
+  />
+  <meta name="author" content="Nadanapriyadharshini S" />
+  <meta property="og:title" content="Nadanapriyadharshini S | Aspiring Data Analyst &amp; Web Developer" />
+  <meta
+    property="og:description"
+    content="Personal portfolio showcasing projects, skills, internship training, education, certifications, and resume of Nadanapriyadharshini S."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050816" id="themeColorMeta" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050816'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='url(%23g)'%3ENP%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Restore saved theme immediately to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('np-portfolio-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#050816');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient decorative background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Nadanapriyadharshini S — Home">
+        <span class="brand-mark" aria-hidden="true">NP</span>
+        <span class="brand-text">Nadanapriyadharshini<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#internship" class="nav-link" data-section="internship">Internship</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light mode"
+          title="Toggle dark / light theme"
+          aria-pressed="false"
+        >
+          <span class="theme-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="theme-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Top scroll progress indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section" aria-label="Introduction">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MCA Student &middot; Open to Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hello, I'm <span class="gradient-text">Nadanapriyadharshini S</span>
+          </h1>
+
+          <p class="hero-role">Aspiring Data Analyst <span class="role-sep" aria-hidden="true">|</span> Web Developer</p>
+
+          <p class="hero-description">
+            I am an enthusiastic MCA student passionate about Data Analytics and Web Development. I enjoy exploring data, building practical applications and transforming ideas into meaningful solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View My Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Fatima College (MCA)</span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpeg"
+                alt="Portrait photograph of Nadanapriyadharshini S"
+                class="portrait-img"
+                width="420"
+                height="525"
+                fetchpriority="high"
+                decoding="async"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <span class="badge-icon blue">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
+              <span class="badge-label">Data Analytics</span>
+            </div>
+
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <span class="badge-icon purple">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="badge-label">Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true"><span class="scroll-wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Academic foundation in Mathematics paired with postgraduate focus in Computer Applications.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-narrative reveal">
+            <div class="card-header-inline">
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <h3>Profile Summary</h3>
+            </div>
+            <p>
+              I am currently pursuing my Master of Computer Applications at Fatima College, with a Bachelor's degree in Mathematics.
+            </p>
+            <p>
+              I have a strong interest in Data Analytics and Web Development. I enjoy analyzing data, developing applications, learning new technologies and solving real-world problems.
+            </p>
+            <p>
+              I am a motivated learner with analytical thinking, problem-solving and teamwork abilities. I look forward to opportunities where I can enhance my technical knowledge and gain practical industry experience.
+            </p>
+
+            <div class="about-facts">
+              <div class="fact-item">
+                <span class="fact-label">Degree</span>
+                <span class="fact-value">MCA (Pursuing)</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">College</span>
+                <span class="fact-value">Fatima College</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Tamil Nadu, India</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Prior Degree</span>
+                <span class="fact-value">B.Sc. Mathematics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="card reveal">
+              <div class="card-header-inline">
+                <span class="icon-box purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                  </svg>
+                </span>
+                <h3>Soft Skills</h3>
+              </div>
+              <ul class="pill-list" aria-label="Soft Skills">
+                <li class="pill">Analytical Thinking</li>
+                <li class="pill">Team Collaboration</li>
+                <li class="pill">Time Management</li>
+                <li class="pill">Problem Solving</li>
+                <li class="pill">Communication</li>
+                <li class="pill">Adaptability</li>
+              </ul>
+            </div>
+
+            <div class="card reveal">
+              <div class="card-header-inline">
+                <span class="icon-box blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </span>
+                <h3>Languages Known</h3>
+              </div>
+              <ul class="lang-list" aria-label="Languages">
+                <li class="lang-item">
+                  <span class="lang-dot" aria-hidden="true"></span>
+                  <span>Tamil</span>
+                </li>
+                <li class="lang-item">
+                  <span class="lang-dot" aria-hidden="true"></span>
+                  <span>English</span>
+                </li>
+                <li class="lang-item">
+                  <span class="lang-dot" aria-hidden="true"></span>
+                  <span>Kannada</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Career Interests -->
+        <div class="subsection reveal">
+          <div class="subsection-header">
+            <h3 class="subsection-title">Career <span class="gradient-text">Interests</span></h3>
+            <p class="subsection-note">Roles and domains where I aim to apply my analytical and technical foundation.</p>
+          </div>
+          <div class="interests-grid">
+            <article class="interest-card">
+              <span class="interest-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
+              <h4>Data Analytics</h4>
+              <p>Exploring patterns, trends and structured insights from data.</p>
+            </article>
+
+            <article class="interest-card">
+              <span class="interest-icon purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h4>Web Development</h4>
+              <p>Designing responsive interfaces and practical web applications.</p>
+            </article>
+
+            <article class="interest-card">
+              <span class="interest-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h4>Python Development</h4>
+              <p>Building clean scripts, analytical workflows and backend logic.</p>
+            </article>
+
+            <article class="interest-card">
+              <span class="interest-icon purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+              <h4>Business Intelligence</h4>
+              <p>Turning business information into clear dashboards for decisions.</p>
+            </article>
+
+            <article class="interest-card">
+              <span class="interest-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                  <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+                </svg>
+              </span>
+              <h4>Data Visualization</h4>
+              <p>Communicating findings visually using intuitive charts and reports.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Technical Toolkit</span>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Core languages, analytics platforms, databases, and web technologies I work with.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <div>
+                <h3>Programming</h3>
+                <p class="skill-category-note">Problem-solving &amp; core logic</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2C8 2 8 4 8 6v2h8v1H6c-2 0-4 1-4 4s2 4 4 4h2v-2c0-2 1-3 3-3h4c2 0 3-1 3-3V6c0-2-2-4-6-4z"></path>
+                    <circle cx="10.5" cy="5.5" r="0.8" fill="currentColor"></circle>
+                    <path d="M12 22c4 0 4-2 4-4v-2H8v-1h10c2 0 4-1 4-4s-2-4-4-4h-2v2c0 2-1 3-3 3H9c-2 0-3 1-3 3v3c0 2 2 4 6 4z"></path>
+                    <circle cx="13.5" cy="18.5" r="0.8" fill="currentColor"></circle>
+                  </svg>
+                </span>
+                <span>Python</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 7a7 7 0 1 0 0 10"></path>
+                  </svg>
+                </span>
+                <span>C</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 6a6 6 0 1 0 0 12"></path>
+                    <line x1="15" y1="12" x2="19" y2="12"></line>
+                    <line x1="17" y1="10" x2="17" y2="14"></line>
+                    <line x1="20" y1="12" x2="23" y2="12"></line>
+                    <line x1="21.5" y1="10.5" x2="21.5" y2="13.5"></line>
+                  </svg>
+                </span>
+                <span>C++</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Data Analytics & Visualization -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
+              <div>
+                <h3>Data Analytics &amp; Visualization</h3>
+                <p class="skill-category-note">Dashboards &amp; reporting tools</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="13" width="4" height="7" rx="1"></rect>
+                    <rect x="10" y="9" width="4" height="11" rx="1"></rect>
+                    <rect x="16" y="4" width="4" height="16" rx="1"></rect>
+                  </svg>
+                </span>
+                <span>Power BI</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="3" x2="12" y2="21"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="7" y1="5" x2="7" y2="9"></line>
+                    <line x1="5" y1="7" x2="9" y2="7"></line>
+                    <line x1="17" y1="15" x2="17" y2="19"></line>
+                    <line x1="15" y1="17" x2="19" y2="17"></line>
+                  </svg>
+                </span>
+                <span>Tableau</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <line x1="3" y1="9" x2="21" y2="9"></line>
+                    <line x1="3" y1="15" x2="21" y2="15"></line>
+                    <line x1="9" y1="3" x2="9" y2="21"></line>
+                  </svg>
+                </span>
+                <span>Microsoft Excel</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Database</h3>
+                <p class="skill-category-note">Relational querying &amp; storage</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                    <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                  </svg>
+                </span>
+                <span>SQL</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16M4 12h16M4 18h10"></path>
+                  </svg>
+                </span>
+                <span>MySQL</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="6" rx="1"></rect>
+                    <rect x="3" y="14" width="18" height="6" rx="1"></rect>
+                    <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                    <line x1="7" y1="17" x2="7.01" y2="17"></line>
+                  </svg>
+                </span>
+                <span>PostgreSQL</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Web Technologies -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="icon-box purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Web Technologies</h3>
+                <p class="skill-category-note">Structure &amp; responsive styling</p>
+              </div>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <span>HTML</span>
+              </li>
+              <li class="skill-chip">
+                <span class="chip-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                    <path d="M2 17l10 5 10-5"></path>
+                    <path d="M2 12l10 5 10-5"></path>
+                  </svg>
+                </span>
+                <span>CSS</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Academic projects combining analytical dashboards and structured web application workflows.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal">
+            <div class="project-preview preview-analytics" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span class="dot r"></span>
+                  <span class="dot y"></span>
+                  <span class="dot g"></span>
+                  <span class="mock-title">market-analytics-dashboard</span>
+                </div>
+                <div class="mock-canvas">
+                  <svg viewBox="0 0 360 130" class="chart-svg" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45" />
+                        <stop offset="100%" stop-color="#a855f7" stop-opacity="0.02" />
+                      </linearGradient>
+                      <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#60a5fa" />
+                        <stop offset="100%" stop-color="#c084fc" />
+                      </linearGradient>
+                    </defs>
+                    <g stroke="currentColor" stroke-opacity="0.1" stroke-width="1">
+                      <line x1="0" y1="30" x2="360" y2="30" />
+                      <line x1="0" y1="65" x2="360" y2="65" />
+                      <line x1="0" y1="100" x2="360" y2="100" />
+                    </g>
+                    <g fill="#60a5fa" fill-opacity="0.18">
+                      <rect x="18" y="96" width="12" height="34" rx="2" />
+                      <rect x="58" y="84" width="12" height="46" rx="2" />
+                      <rect x="98" y="90" width="12" height="40" rx="2" />
+                      <rect x="138" y="68" width="12" height="62" rx="2" />
+                      <rect x="178" y="76" width="12" height="54" rx="2" />
+                      <rect x="218" y="54" width="12" height="76" rx="2" />
+                      <rect x="258" y="44" width="12" height="86" rx="2" />
+                      <rect x="298" y="34" width="12" height="96" rx="2" />
+                      <rect x="334" y="22" width="12" height="108" rx="2" />
+                    </g>
+                    <path d="M 0 106 L 35 92 L 70 98 L 108 74 L 145 80 L 184 52 L 222 60 L 260 36 L 300 42 L 340 16 L 360 20 L 360 130 L 0 130 Z" fill="url(#areaGrad)" />
+                    <path d="M 0 106 L 35 92 L 70 98 L 108 74 L 145 80 L 184 52 L 222 60 L 260 36 L 300 42 L 340 16 L 360 20" fill="none" stroke="url(#lineGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="260" cy="36" r="4" fill="#a855f7" stroke="#ffffff" stroke-width="1.5" />
+                    <circle cx="340" cy="16" r="4" fill="#60a5fa" stroke="#ffffff" stroke-width="1.5" />
+                  </svg>
+                  <div class="mock-pill">Trend Overview</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">01</span>
+                <span class="date-badge">May 2026</span>
+              </div>
+              <h3 class="project-title">Stock Market Prediction and Analytics</h3>
+              <ul class="project-points">
+                <li>Developed a stock market analytics dashboard to study stock performance and market trends.</li>
+                <li>Processed and visualized financial data to generate insights and support data-driven decisions.</li>
+                <li>Presented market patterns through dashboard visuals to make analysis easier to understand.</li>
+              </ul>
+              <div class="tag-row" aria-label="Project focus areas">
+                <span class="tag">Analytics</span>
+                <span class="tag">Dashboard</span>
+                <span class="tag">Visualization</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal">
+            <div class="project-preview preview-webapp" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span class="dot r"></span>
+                  <span class="dot y"></span>
+                  <span class="dot g"></span>
+                  <span class="mock-title">furniture-business-system</span>
+                </div>
+                <div class="mock-arch">
+                  <div class="arch-node">
+                    <span class="node-badge blue">Customer</span>
+                    <span class="node-line"></span>
+                    <span class="node-line short"></span>
+                  </div>
+                  <div class="arch-connector">
+                    <span></span>
+                  </div>
+                  <div class="arch-node center">
+                    <span class="node-badge grad">Flask App</span>
+                    <span class="node-sub">PostgreSQL</span>
+                  </div>
+                  <div class="arch-connector">
+                    <span></span>
+                  </div>
+                  <div class="arch-node">
+                    <span class="node-badge purple">Admin</span>
+                    <span class="node-line"></span>
+                    <span class="node-line short"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">02</span>
+                <span class="date-badge">October 2026</span>
+              </div>
+              <h3 class="project-title">Custom Furniture Order and Business Management System</h3>
+              <ul class="project-points">
+                <li>Built a web application for managing a furniture business.</li>
+                <li>Created separate customer and admin modules.</li>
+                <li>Developed a dashboard to manage products and custom orders.</li>
+                <li>Organized business information in one system for easier management.</li>
+              </ul>
+              <div class="tag-row" aria-label="Technologies used">
+                <span class="tag tech">Python</span>
+                <span class="tag tech">Flask</span>
+                <span class="tag tech">PostgreSQL</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERNSHIP & TRAINING ==================== -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Practical Exposure</span>
+          <h2 class="section-title">Internship &amp; <span class="gradient-text">Training</span></h2>
+          <p class="section-subtitle">
+            Industry-oriented programs strengthening my analytical workflow and web development skills.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="entry-type">Internship</span>
+                  <h3>Data Analytics Integrated with AI</h3>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 21h18"></path>
+                      <path d="M5 21V7l8-4v18"></path>
+                      <path d="M19 21V11l-6-4"></path>
+                    </svg>
+                    Gateway Software Solutions, Coimbatore
+                  </p>
+                </div>
+                <span class="date-badge">May 2026</span>
+              </div>
+              <p class="timeline-desc">
+                Completed internship training in Data Analytics integrated with AI, gaining practical exposure to analytical tools, problem-solving techniques and industry workflows through team-based projects.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker active" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <span class="entry-type purple">Training</span>
+                  <h3>Web Development Training</h3>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 21h18"></path>
+                      <path d="M5 21V7l8-4v18"></path>
+                      <path d="M19 21V11l-6-4"></path>
+                    </svg>
+                    Besant Technologies, Velachery
+                  </p>
+                </div>
+                <span class="date-badge active">Currently Pursuing</span>
+              </div>
+              <p class="timeline-desc">
+                Currently pursuing training with .NET backend development.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Academic Background</span>
+          <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            Building strong quantitative reasoning and computer application expertise.
+          </p>
+        </div>
+
+        <div class="education-grid">
+          <article class="card education-card reveal">
+            <div class="edu-top">
+              <span class="icon-box blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <span class="date-badge active">June 2025 – Present</span>
+            </div>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="edu-college">Fatima College</p>
+            <div class="edu-footer">
+              <span class="edu-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                Currently Pursuing
+              </span>
+            </div>
+          </article>
+
+          <article class="card education-card reveal">
+            <div class="edu-top">
+              <span class="icon-box purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </span>
+              <span class="date-badge">June 2022 – April 2025</span>
+            </div>
+            <h3>Bachelor of Science in Mathematics</h3>
+            <p class="edu-college">Fatima College</p>
+            <div class="edu-footer">
+              <span class="cgpa-badge">CGPA: 7.2</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Credentials</span>
+          <h2 class="section-title"><span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">
+            Verified certificates earned through academic coursework and internship training.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="card cert-card reveal">
+            <div class="cert-icon-wrap blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-label">Academic Certification</span>
+              <h3>NPTEL Certificate – Data Mining</h3>
+              <p>Completed NPTEL certification focused on core data mining concepts and techniques.</p>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-icon-wrap purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-label">Industry Training</span>
+              <h3>Internship Certificate – Data Analytics</h3>
+              <p>Awarded upon completing hands-on internship training in Data Analytics.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SECTION ==================== -->
+    <section id="resume" class="section section-alt resume-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Curriculum Vitae</span>
+          <h2 class="section-title">My <span class="gradient-text">Resume</span></h2>
+          <p class="section-subtitle">
+            Preview my original uploaded resume PDF below, download a copy, or open it in a new tab.
+          </p>
+        </div>
+
+        <div class="resume-actions reveal">
+          <a
+            href="assets/Nadanapriyadharshini_Resume.pdf"
+            download="Nadanapriyadharshini_Resume.pdf"
+            class="btn btn-primary"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+
+          <a
+            href="assets/Nadanapriyadharshini_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>View Resume in New Tab</span>
+          </a>
+
+          <a href="#home" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Back to Home</span>
+          </a>
+        </div>
+
+        <div class="card resume-shell reveal">
+          <div class="resume-toolbar">
+            <div class="resume-file-info">
+              <span class="pdf-badge" aria-hidden="true">PDF</span>
+              <span class="resume-filename">Nadanapriyadharshini_Resume.pdf</span>
+            </div>
+            <div class="viewer-controls" role="group" aria-label="PDF viewer height controls">
+              <button type="button" class="viewer-btn" data-height="compact" title="Compact view">Compact</button>
+              <button type="button" class="viewer-btn active" data-height="standard" title="Standard view">Standard</button>
+              <button type="button" class="viewer-btn" data-height="tall" title="Expanded full-page view">Expand</button>
+            </div>
+          </div>
+
+          <div class="resume-frame-wrap" id="resumeFrameWrap">
+            <iframe
+              id="resumeFrame"
+              src="assets/Nadanapriyadharshini_Resume.pdf#toolbar=1&amp;navpanes=0&amp;scrollbar=1&amp;view=FitH"
+              title="Nadanapriyadharshini S — Resume PDF"
+            >
+              <div class="pdf-fallback">
+                <p>Your browser does not support embedded PDF previews.</p>
+                <div class="pdf-fallback-actions">
+                  <a href="assets/Nadanapriyadharshini_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open PDF in New Tab</a>
+                  <a href="assets/Nadanapriyadharshini_Resume.pdf" download="Nadanapriyadharshini_Resume.pdf" class="btn btn-secondary">Download PDF</a>
+                </div>
+              </div>
+            </iframe>
+          </div>
+
+          <p class="resume-mobile-hint">
+            Use the built-in PDF toolbar above to scroll, zoom, or print. On mobile devices where inline PDF scrolling is limited, tap <strong>View Resume in New Tab</strong> or <strong>Download Resume</strong> for the full-screen experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            I'm open to Data Analyst, Web Developer, and related internship opportunities. Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="card contact-info-card reveal">
+            <h3>Contact Details</h3>
+            <p class="contact-intro">
+              Reach out directly via email, phone, or LinkedIn — I'd be glad to connect regarding opportunities or collaborations.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="icon-box blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="detail-label">Name</span>
+                  <span class="detail-value">Nadanapriyadharshini S</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="icon-box purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="detail-label">Email</span>
+                  <div class="copy-row">
+                    <a href="mailto:nadana3124@gmail.com" class="detail-value link">nadana3124@gmail.com</a>
+                    <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="nadana3124@gmail.com" aria-label="Copy email address" title="Copy email">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                      </svg>
+                      <span class="copy-text">Copy</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="icon-box blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="detail-label">Phone</span>
+                  <a href="tel:6380257382" class="detail-value link">6380257382</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="icon-box purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Tamil Nadu, India</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="icon-box blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div class="contact-detail">
+                  <span class="detail-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/nadanapriyadharshini-s-a00277393"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="detail-value link break-all"
+                  >
+                    linkedin.com/in/nadanapriyadharshini-s-a00277393
+                  </a>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-quick-actions">
+              <a href="mailto:nadana3124@gmail.com" class="btn btn-primary btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>Email Me</span>
+              </a>
+              <a href="tel:6380257382" class="btn btn-secondary btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Call Me</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/nadanapriyadharshini-s-a00277393"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form (mailto) -->
+          <div class="card contact-form-card reveal">
+            <h3>Send a Message</h3>
+            <p class="form-note">
+              This form uses your device's email app (<code>mailto:</code>) — no messages are stored on a server.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Your Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="senderName"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Your Email <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="emailError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="messageSubject">Subject <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="messageSubject"
+                  name="subject"
+                  placeholder="Internship opportunity / Collaboration"
+                  required
+                />
+                <span class="field-error" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="messageBody">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="messageBody"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="field-error" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span>Open in Email App</span>
+              </button>
+
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">NP</span>
+          <span class="brand-text">Nadanapriyadharshini S</span>
+        </a>
+        <p class="footer-tagline">Aspiring Data Analyst &amp; Web Developer &middot; Tamil Nadu, India</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internship">Internship</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="mailto:nadana3124@gmail.com" aria-label="Email Nadanapriyadharshini S" title="Email">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="tel:6380257382" aria-label="Call Nadanapriyadharshini S" title="Call">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/nadanapriyadharshini-s-a00277393"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn Profile"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Nadanapriyadharshini S. All rights reserved.</p>
+        <p>Curious mind, creative thinker, and a learner turning possibilities into reality. ✨</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button with circular progress -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="progress-ring-bg" cx="24" cy="24" r="21" />
+      <circle class="progress-ring-fill" id="progressRingFill" cx="24" cy="24" r="21" />
+    </svg>
+    <svg class="arrow-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
